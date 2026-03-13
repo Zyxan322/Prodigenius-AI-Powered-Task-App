@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "1008049343145",
+    "project_id": "prodigenius-ddef3",
+    "storage_bucket": "prodigenius-ddef3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1008049343145:android:7425302eb1e9f8587f77b8",
+        "android_client_info": {
+          "package_name": "com.example.prodigenius"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1008049343145-89oqafbrj9gfuchhvn0joe6c2lk08l74.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.prodigenius",
+            "certificate_hash": "f4a22ca52d4ab76fdc3e334e0df68913405d9a43"
+          }
+        },
+        {
+          "client_id": "1008049343145-j19m9c57p4iu9usaoni4hn4lvb48a2b3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.prodigenius",
+            "certificate_hash": "e6f54dd9cb18248f5dfce350f14253130d6e949f"
+          }
+        },
+        {
+          "client_id": "1008049343145-r32atuqg3o4o27tup3i9g3guvtjibfno.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD74_WJoQ3_-WgH4AuZ3jacs52NevAKcJc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1008049343145-r32atuqg3o4o27tup3i9g3guvtjibfno.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
